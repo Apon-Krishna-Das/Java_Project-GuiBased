@@ -1,0 +1,30 @@
+Date and time: 21:16 PM, 16/01/2026
+Product Name : mouse
+Category : Accessories
+Quantity : 4
+
+-------------------------
+Date and time: 22:15 PM, 16/01/2026
+Product Name : mouse
+Category : Accessories
+Quantity : 4
+
+-------------------------
+Date and time: 23:51 PM, 16/01/2026
+Product Name : mouse
+Category : Accessories
+Quantity : 5
+
+-------------------------
+Date and time: 02:05 AM, 17/01/2026
+Product Name : usb cable
+Category : Accessories
+Quantity : 4
+
+-------------------------
+Date and time: 12:27 PM, 17/01/2026
+Product Name : mouse
+Category : Accessories
+Quantity : 5
+
+-------------------------
