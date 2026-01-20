@@ -5,8 +5,8 @@ public class PriceCalculator extends ProductList {
     @Override
     public String calculateWithCategory(int quantity, String productName, String selectedCategory) {
         for (int i = 0; i < rows.length; i++) {
-            if (rows[i][0].toUpperCase().equals(productName.trim().toUpperCase())) {
-                if (rows[i][1].toUpperCase().equals(selectedCategory.trim().toUpperCase())) {
+            if (rows[i][0].toUpperCase().equals(productName.toUpperCase())) {
+                if (rows[i][1].toUpperCase().equals(selectedCategory.toUpperCase())) {
                     int pricePerUnit = Integer.parseInt(rows[i][2]);
                     int totalPrice = pricePerUnit * quantity;
 
@@ -24,7 +24,7 @@ public class PriceCalculator extends ProductList {
 
     public boolean reduceStock(String productName, int quantity) {
         for (int i = 0; i < rows.length; i++) {
-            if (rows[i][0].toUpperCase().equals(productName.trim().toUpperCase())) {
+            if (rows[i][0].toUpperCase().equals(productName.toUpperCase())) {
                 int currentStock = Integer.parseInt(rows[i][3]);
                 if (currentStock >= quantity) {
                     rows[i][3] = String.valueOf(currentStock - quantity);
@@ -37,7 +37,7 @@ public class PriceCalculator extends ProductList {
 
     public int getStock(String productName) {
         for (int i = 0; i < rows.length; i++) {
-            if (rows[i][0].toUpperCase().equals(productName.trim().toUpperCase())) {
+            if (rows[i][0].toUpperCase().equals(productName.toUpperCase())) {
                 return Integer.parseInt(rows[i][3]);
             }
         }
@@ -46,7 +46,7 @@ public class PriceCalculator extends ProductList {
 
     public void updateStock(String productName, int diff) {
         for (int i = 0; i < rows.length; i++) {
-            if (rows[i][0].toUpperCase().equals(productName.trim().toUpperCase())) {
+            if (rows[i][0].toUpperCase().equals(productName.toUpperCase())) {
                 int currentStock = Integer.parseInt(rows[i][3]);
                 rows[i][3] = String.valueOf(currentStock - diff);
                 break;
