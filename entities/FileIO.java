@@ -11,7 +11,7 @@ public class FileIO {
     private File file;
     private FileWriter fileWriter;
 
-    public void saveCustomerInfo(String text) throws IOException {
+    public void saveCustomerInfo(String cName, String cPhnNum) throws IOException {
 
         file = new File("/Users/apon/JavaProjectGui/Data/Customer_Info.txt");
 
@@ -25,15 +25,15 @@ public class FileIO {
         String timeAndDate = date.format(format);
 
         fileWriter = new FileWriter(file, true);
-        fileWriter.write("Date and time: " + timeAndDate);
-        fileWriter.write("\n");
-        fileWriter.write(text);
-        fileWriter.write("\n-------------------------\n");
+        fileWriter.write("Date and time : " + timeAndDate);
+        fileWriter.write("Name  : " + cName + "\n");
+        fileWriter.write("Phone Number  : " + cPhnNum + "\n");
+        fileWriter.write("-------------------------\n");
         fileWriter.flush();
         fileWriter.close();
     }
 
-    public void saveProductInfo(String text) throws IOException {
+    public void saveProductInfo(String pName, String pCat, String pQty) throws IOException {
 
         file = new File("/Users/apon/JavaProjectGui/Data/Product_Info.txt");
 
@@ -47,10 +47,11 @@ public class FileIO {
         String timeAndDate = date.format(format);
 
         fileWriter = new FileWriter(file, true);
-        fileWriter.write("Date and time: " + timeAndDate);
-        fileWriter.write("\n");
-        fileWriter.write(text);
-        fileWriter.write("\n-------------------------\n");
+        fileWriter.write("Date and time : " + timeAndDate + "\n");
+        fileWriter.write("Name  : " + pName + "\n");
+        fileWriter.write("Category  : " + pCat + "\n");
+        fileWriter.write("Sold Quantity  : " + pQty + "\n");
+        fileWriter.write("-------------------------\n");
         fileWriter.flush();
         fileWriter.close();
     }
