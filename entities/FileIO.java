@@ -26,7 +26,7 @@ public class FileIO {
 
         fileWriter = new FileWriter(file, true);
         fileWriter.write("Date and time : " + timeAndDate);
-        fileWriter.write("Name  : " + cName + "\n");
+        fileWriter.write("\nName  : " + cName + "\n");
         fileWriter.write("Phone Number  : " + cPhnNum + "\n");
         fileWriter.write("-------------------------\n");
         fileWriter.flush();
